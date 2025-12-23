@@ -39,7 +39,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "0.33.1",
     "@azure/identity": "4.5.0",
-    "@langchain/core": "0.3.26",
+    "@langchain/core": "0.3.80",
     "@midscene/shared": "workspace:*",
     "@ui-tars/action-parser": "1.0.1",
     "openai": "4.81.0",
